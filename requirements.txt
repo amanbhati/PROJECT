@@ -1,0 +1,7 @@
+streamlit
+pandas
+requests
+SQLAlchemy
+langchain
+langchain-community
+langchain-google-generativeai
